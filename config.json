@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configparse",
+        "uuid": 971210,
+        "checksum": "sxd80s"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
